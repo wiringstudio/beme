@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="maskBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+    <linearGradient id="maskLens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed background wajib untuk Android Adaptive / Maskable Icon -->
+  <rect x="0" y="0" width="512" height="512" fill="url(#maskBg)" />
+
+  <!-- Elemen inti diposisikan di dalam safe zone tengah (~68%) agar tidak terpotong launcher bulat -->
+  <g transform="translate(82 82) scale(0.68)">
+    <rect x="86" y="86" width="158" height="158" rx="30" fill="#FFFFFF" fill-opacity="0.96" />
+    <rect x="268" y="86" width="158" height="158" rx="30" fill="#FFFFFF" fill-opacity="0.72" />
+    <rect x="268" y="268" width="158" height="158" rx="30" fill="#FFFFFF" fill-opacity="0.96" />
+
+    <rect x="86" y="268" width="158" height="158" rx="30" fill="#0F172A" />
+    <rect x="106" y="346" width="10" height="56" rx="5" fill="#F59E0B" />
+    <rect x="128" y="352" width="88" height="14" rx="7" fill="#FFFFFF" />
+    <rect x="128" y="376" width="60" height="10" rx="5" fill="#CBD5E1" />
+    <circle cx="206" cy="304" r="10" fill="#10B981" />
+
+    <circle cx="256" cy="256" r="78" fill="#0F172A" />
+    <circle cx="256" cy="256" r="62" fill="#1E293B" stroke="#FFFFFF" stroke-width="8" />
+    <circle cx="256" cy="256" r="36" fill="url(#maskLens)" />
+    <circle cx="242" cy="242" r="10" fill="#FFFFFF" fill-opacity="0.85" />
+  </g>
+</svg>
