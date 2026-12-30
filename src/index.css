@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+html,
+body,
+#root {
+height: 100%;
+margin: 0;
+padding: 0;
+/* Cegah pull-to-refresh yang mengganggu saat menggeser tab Kamera/Galeri di HP */
+overscroll-behavior-y: none;
+-webkit-tap-highlight-color: transparent;
+}
+
+body {
+font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+}
+
+/* Pastikan cetak PDF multi-halaman tidak terpotong oleh kontainer h-[100dvh] */
+@media print {
+html,
+body,
+#root {
+height: auto !important;
+min-height: 0 !important;
+overflow: visible !important;
+background: #ffffff !important;
+}
+}

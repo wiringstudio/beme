@@ -8,16 +8,14 @@ const CACHE_NAME = 'beme-offline-v1';
 
 // Daftar awal (diisi lengkap otomatis saat proses build Vite)
 const PRECACHE_URLS = [
-  "./",
-  "./index.html",
-  "./assets/index-CnPcF0UC.css",
-  "./assets/index-DOU40NGg.js",
-  "./icon-192.png",
-  "./icon-512.png",
-  "./icon-maskable-512.png",
-  "./icon-maskable.svg",
-  "./icon.svg",
-  "./manifest.json"
+  './',
+  './index.html',
+  './manifest.json',
+  './icon.svg',
+  './icon-maskable.svg',
+  './icon-192.png',
+  './icon-512.png',
+  './icon-maskable-512.png'
 ];
 
 // ---- Install: simpan aset penting ke cache lokal ----
